@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oilam — Oila Galereyasi va Xotiralar</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header class="hero">
+            <div class="hero-top">
+                <span class="hero-tag">● Xonadonimiz solnomasi · 23 nafar yaqin inson</span>
+                <span class="hero-subtag">Oila galereyasi va xotiralar markazi</span>
+            </div>
+        
+            <h1>Xush kelibsiz, <span class="brand-gold">Oila</span><span class="brand-blue">m</span> davrasiga</h1>
+            <p>
+                Bu sahifa xonadonimizning eng aziz insonlari, birgalikdagi quvonchli kunlarimiz,
+                an'analarimiz va qalbimizda saqlanib qolgan muhim voqealarni bir joyda jamlaydi. Har bir
+                a'zoning ma'lumotini ko'ring, rasm biriktiring yoki yangi xotira yozib qoldiring.
+            </p>
+        
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-head">
+                        <span class="hl-label gold">QADRIYATLAR</span>
+                        <span class="hl-badge gold">Hurmat</span>
+                    </div>
+                    <h3>Kattalarga ehtirom va mehr</h3>
+                    <p>Bobo-buvi va ota-onamizning duolari, samimiy maslahatlari oilamiz poydevoridir.</p>
+                </div>
+        
+                <div class="highlight-card">
+                    <div class="highlight-head">
+                        <span class="hl-label blue">AN'ANALAR</span>
+                        <span class="hl-badge blue">Dasturxon</span>
+                    </div>
+                    <h3>Bayram va yakshanba uchrashuvlari</h3>
+                    <p>Amma, amaki, kelnoyi va farzandlar bir dasturxon atrofida jam bo'ladigan iliq lahzalar.</p>
+                </div>
+        
+                <div class="highlight-card">
+                    <div class="highlight-head">
+                        <span class="hl-label amber">XOTIRALAR</span>
+                        <span class="hl-badge amber"><span id="memoriesCount">0</span> ta</span>
+                    </div>
+                    <h3>Unutilmas oilaviy voqealar</h3>
+                    <p>Sayohatlar, oilaviy bayramlar va kundalik quvonchli lahzalar daftarida saqlanadi.</p>
+                </div>
+        
+                <div class="highlight-card">
+                    <div class="highlight-head">
+                        <span class="hl-label emerald">YUTUQLAR</span>
+                        <span class="hl-badge emerald">Kamolot</span>
+                    </div>
+                    <h3>O'qish, mehnat va hamjihatlik</h3>
+                    <p>Har bir oila a'zosining intilishi va erishgan muvaffaqiyatlari umumiy faxrimizdir.</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Filtr va qidiruv -->
+        <section class="controls">
+            <div class="filters" id="filters">
+                <button class="filter-btn active" data-group="Barchasi">Barchasi (23)</button>
+                <button class="filter-btn" data-group="Kattalar">Bobo &amp; Buvi</button>
+                <button class="filter-btn" data-group="Oilam">Bizning oila</button>
+                <button class="filter-btn" data-group="1-ammam">1-ammam</button>
+                <button class="filter-btn" data-group="2-ammam">2-ammam</button>
+                <button class="filter-btn" data-group="3-ammam">3-ammam</button>
+                <button class="filter-btn" data-group="Amakim">Amakim</button>
+            </div>
+            <input type="text" id="searchInput" class="search-box" placeholder="Ism bo'yicha qidirish..." />
+        </section>
+
+        <!-- Oila a'zolari kartochkalari -->
+        <section>
+            <div class="grid" id="familyGrid"></div>
+        </section>
+
+        <!-- Xotiralar, voqealar va muhim sanalar -->
+        <section class="memories-section">
+            <div class="section-head">
+                <div>
+                    <h2>Xotiralar va muhim sanalar</h2>
+                    <p>Oiladagi quvonchli kunlar, sayohatlar va esda qolarli voqealar</p>
+                </div>
+            </div>
+
+            <form class="memory-form" id="memoryForm">
+                <input type="text" id="memoryTitle" class="input"
+                    placeholder="Voqea yoki sana nomi (masalan: Navro'z dasturxoni)" required />
+                <input type="date" id="memoryDate" class="input date-input" />
+                <select id="memoryTag" class="input select-input">
+                    <option value="Muhim sana">Muhim sana</option>
+                    <option value="Xotira">Xotira</option>
+                    <option value="Yig'ilish">Yig'ilish</option>
+                    <option value="Sayohat">Sayohat</option>
+                </select>
+                <input type="text" id="memoryNote" class="input note-input" placeholder="Qisqa izoh yozing..."
+                    required />
+                <button type="submit" class="btn-primary">Qo'shish</button>
+            </form>
+
+            <div class="memories-list" id="memoriesList"></div>
+        </section>
+    </div>
+
+    <!-- A'zo tafsilotlari modal oynasi -->
+    <div class="modal-backdrop" id="modal">
+        <div class="modal">
+            <button class="close-btn" id="closeModal" aria-label="Yopish">&times;</button>
+            <div class="avatar-wrap" id="modalAvatar"></div>
+            <h2 class="name" id="modalName"></h2>
+            <span class="group-badge" id="modalGroup"></span>
+
+            <div class="modal-fields">
+                <label class="field-label">
+                    Oila ichidagi o'rni / izoh
+                    <input type="text" id="modalRoleInput" class="input" placeholder="Masalan: Eng mehribon bobo..." />
+                </label>
+
+                <label class="field-label">
+                    Rasm manzili yoki fayl tanlash
+                    <input type="text" id="modalPhotoInput" class="input" placeholder="../rasm/ism.png" />
+                </label>
+
+                <div class="file-row">
+                    <label class="file-btn">
+                        Kompyuterdan rasm tanlash
+                        <input type="file" id="modalFileInput" accept="image/*" hidden />
+                    </label>
+                    <button type="button" id="saveMemberBtn" class="btn-primary">Saqlash</button>
+                </div>
+            </div>
+
+            <pre id="modalJson"></pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

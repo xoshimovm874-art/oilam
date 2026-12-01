@@ -1,0 +1,48 @@
+{
+  "members": [
+    { "name": "Bobom", "group": "Kattalar", "photo": "../rasm/opqim.png", "role": "Oila tayanchi va duogo'yi" },
+    { "name": "Buvim", "group": "Kattalar", "photo": "../rasm/buvim.png", "role": "Mehribon buvijon" },
+
+    { "name": "Dadam", "group": "Oilam", "photo": "../rasm/dadam.png", "role": "Oila boshlig'i" },
+    { "name": "Onam", "group": "Oilam", "photo": "../rasm/ayam.png", "role": "Mehribon onajon" },
+    { "name": "Yoqutxon", "group": "Oilam", "photo": "../rasm/opam.png", "role": "Opa" },
+    { "name": "Muhammadqodir", "group": "Oilam", "photo": "../rasm/ozim.png", "role": "Oila a'zosi" },
+    { "name": "Muhammadyusuf", "group": "Oilam", "photo": "../rasm/opqim.png", "role": "Uka" },
+
+    { "name": "1-ammam", "group": "1-ammam", "photo": "../rasm/fotima ammam.png", "role": "1-amma" },
+    { "name": "Shaxriyor", "group": "1-ammam", "photo": "../rasm/shaxriyor.png", "role": "Jiyan" },
+    { "name": "Behruzbek", "group": "1-ammam", "photo": "../rasm/behruzbek.png", "role": "Jiyan" },
+
+    { "name": "2-ammam", "group": "2-ammam", "photo": "../rasm/malika ammam.png", "role": "2-amma" },
+    { "name": "Dilxushbek", "group": "2-ammam", "photo": "../rasm/dilxushbek.png", "role": "Jiyan" },
+    { "name": "Elshodbek", "group": "2-ammam", "photo": "../rasm/elshodbek.png", "role": "Jiyan" },
+
+    { "name": "3-ammam", "group": "3-ammam", "photo": "../rasm/manzura ammam.png", "role": "3-amma" },
+    { "name": "Zilolaxon", "group": "3-ammam", "photo": "../rasm/zilolaxon.png", "role": "Jiyan" },
+    { "name": "Muhammadjon", "group": "3-ammam", "photo": "../rasm/muhammadjon.png", "role": "Jiyan" },
+    { "name": "Fotima-Zuxra", "group": "3-ammam", "photo": "../rasm/fotima-zuxra.png", "role": "Jiyan" },
+    { "name": "Muhammadiso", "group": "3-ammam", "photo": "../rasm/muhammadiso.png", "role": "Jiyan" },
+
+    { "name": "Amakim", "group": "Amakim", "photo": "../rasm/amakim.png", "role": "Amaki" },
+    { "name": "Kelnoyim", "group": "Amakim", "photo": "../rasm/kelnoyim.png", "role": "Kelnoyi" },
+    { "name": "Muhammadaziz", "group": "Amakim", "photo": "../rasm/muhammadaziz.png", "role": "Amakivachcha" },
+    { "name": "Sumayya", "group": "Amakim", "photo": "../rasm/sumayya.png", "role": "Amakivachcha" },
+    { "name": "Samiyya", "group": "Amakim", "photo": "../rasm/samiyya.png", "role": "Amakivachcha" }
+  ],
+  "memories": [
+    {
+      "id": "m-1",
+      "title": "Oilaviy jamlanma",
+      "date": "2026-12-01",
+      "tag": "Xotira",
+      "note": "Barcha yaqinlarimiz bir sahifada jamlangan esdalik bo'limi."
+    },
+    {
+      "id": "m-2",
+      "title": "Katta dasturxon",
+      "date": "2026-09-01",
+      "tag": "Yig'ilish",
+      "note": "Oila a'zolari bilan samimiy uchrashuv va iliq suhbatlar."
+    }
+  ]
+}
